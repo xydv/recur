@@ -52,6 +52,14 @@ Program ID: `ZtzPHWinzmfmxDBeoEUy2JDSt3qGp3pv1BuAFc6nrop`
 5. **Cancel Subscription** - Cancel the user subscription and close the PDA
 6. **Close Vault** - Close the vault token account
 
+## Development Environment Setup
+
+You can set up a local development environment using nix. Run the following command to enter the development shell with anchor and agave cli preinstalled:
+
+```bash
+nix develop
+```
+
 ## Testing
 
 The project includes comprehensive test coverage:
